@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmallCMS.SharedKernel/SmallCMS.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Content/">
+    <Project Path="src/Modules/Content/SmallCMS.Modules.Content.Application/SmallCMS.Modules.Content.Application.csproj" />
+    <Project Path="src/Modules/Content/SmallCMS.Modules.Content.Domain/SmallCMS.Modules.Content.Domain.csproj" />
+    <Project Path="src/Modules/Content/SmallCMS.Modules.Content.Infrastructure/SmallCMS.Modules.Content.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/SmallCMS.Web/">
+    <Project Path="src/SmallCMS.Web/SmallCMS.Web.Client/SmallCMS.Web.Client.csproj" />
+    <Project Path="src/SmallCMS.Web/SmallCMS.Web/SmallCMS.Web.csproj" />
+  </Folder>
+</Solution>
